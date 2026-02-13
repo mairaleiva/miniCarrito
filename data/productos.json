@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nombre": "Auriculares Inalámbricos",
+    "precio": 18999,
+    "categoria": "audio",
+    "stock": 10,
+    "imagen": "https://media.gettyimages.com/id/1359454724/es/foto/wireless-white-headphones-on-turquoise-background.jpg?s=612x612&w=gi&k=20&c=0b_i23zY1X_xxOrEPN9-whzLfzrilbH_qmvfxPUbfDM="
+  },
+  {
+    "id": 2,
+    "nombre": "Teclado",
+    "precio": 45999,
+    "categoria": "perifericos",
+    "stock": 6,
+    "imagen": "https://media.gettyimages.com/id/1268712200/es/foto/black-pc-keyboard-keyboard-is-very-useful-tool-for-personal-computer-it-is-necessary-to-write.jpg?s=612x612&w=gi&k=20&c=Pd5xiWRvcdaEaE79rZzY4JUrwd9fxmgksSf1MFL6_ZI="
+  },
+  {
+    "id": 3,
+    "nombre": "Mouse",
+    "precio": 21999,
+    "categoria": "perifericos",
+    "stock": 12,
+    "imagen": "https://media.gettyimages.com/id/173863591/es/foto/rat%C3%B3n-de-ordenador.jpg?s=612x612&w=gi&k=20&c=HqHTE3JxGFJmaVwJR3rIjkS-uk4ESlGi2V1pSkXVx1E="
+  },
+  {
+    "id": 4,
+    "nombre": "Parlante Portátil",
+    "precio": 34999,
+    "categoria": "audio",
+    "stock": 5,
+    "imagen": "https://media.gettyimages.com/id/1796863186/es/foto/smart-speaker.jpg?s=612x612&w=gi&k=20&c=S1hiYddyeE0cG072BJ7kGt4-uHuIg7R6Br2Z6cxSjBI="
+  }
+]
